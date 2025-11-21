@@ -1,0 +1,35 @@
+img{
+    width: 200px; height: 300px;
+    padding-bottom: 25px;
+}
+
+h1,h2,h3,p,li,h4{font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: beige;
+padding: 15px;}
+
+body{
+    background-color: rgb(25, 24, 28);
+}
+
+footer{text-align: center; background-color: rgb(99, 86, 111);}
+    
+.Gtxt{
+    margin: 0%;
+    text-align: center;
+    background-color: rgb(73, 79, 83);
+}
+
+nav{margin: 25px; 
+padding: 20px;
+}
+
+a{
+    font-size: larger;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(90, 153, 201);
+    padding: 30px;
+    
+}
+#anexo{
+    text-align: center;
+}
